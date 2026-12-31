@@ -146,6 +146,7 @@ These protected endpoints are simple verification endpoints, but they are useful
 Current route protection in the code:
 
 - `/auth/signup` and `/auth/login` are public
+- `/auth/signup` only accepts the roles `USER`, `KITCHEN` and `SUPPLIER`; asking for `ADMIN` returns `403`
 - `/admin/**` requires role `ADMIN`
 - `/kitchen/**` requires role `KITCHEN`
 - `/user/**` requires role `USER`
